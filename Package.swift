@@ -12,13 +12,13 @@ let package = Package(
             name: "ImageSlideshow",
             targets: ["ImageSlideshow"]),
         .library(
-            name: "ImageSlideshow/Alamofire",
+            name: "ImageSlideshow_Alamofire",
             targets: ["ImageSlideshowAlamofire"]),
         .library(
-            name: "ImageSlideshow/SDWebImage",
+            name: "ImageSlideshow_SDWebImage",
             targets: ["ImageSlideshowSDWebImage"]),
         .library(
-            name: "ImageSlideshow/Kingfisher",
+            name: "ImageSlideshow_Kingfisher",
             targets: ["ImageSlideshowKingfisher"])
     ],
     dependencies: [
